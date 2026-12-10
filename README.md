@@ -15,6 +15,9 @@ module "test" {
   }
 }
 ```
+
+<!-- BEGIN_TF_DOCS -->
+
 ## Requirements
 
 | Name | Version |
@@ -62,3 +65,4 @@ No modules.
 | <a name="output_job_role_name"></a> [job\_role\_name](#output\_job\_role\_name) | n/a |
 | <a name="output_storage_bucket_arn"></a> [storage\_bucket\_arn](#output\_storage\_bucket\_arn) | n/a |
 | <a name="output_storage_bucket_name"></a> [storage\_bucket\_name](#output\_storage\_bucket\_name) | n/a |
+<!-- END_TF_DOCS -->
